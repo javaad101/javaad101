@@ -1,6 +1,6 @@
 # Javaad Ali
 
-It is said that God created man and taught to him the names of things. A person who has been "taught" is a person who has been "caused to learn". Names are abstractions. Abstractions are represented through symbols. The ability to manipulate symbols is the better part of what we call "intelligence." Here, it is our purpose to teach machines the names of things. That is to say that we wish to provide machines with symbols that can be manipulated in ways that are useful to us. 
+The ability to manipulate symbols is the better part of what we call "intelligence." Here, we wish to provide machines with symbols that can be manipulated in ways that are useful to us. 
 
 The repositories presented below are principally concerned with the development of symbols that can be manipulated in ways that are useful to us. Utility is measured with respect to a particular objective. 
 
