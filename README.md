@@ -5,10 +5,40 @@ The ability to manipulate symbols is the better part of what we call "intelligen
 The repositories presented below are principally concerned with the development of symbols that can be manipulated in ways that are useful to us. Utility is measured with respect to a particular objective. 
 
 ### Tax
-Repositories presented under "Tax" are principally concerned with the development of abstractions that can be used to produce useful results to questions relating to United States federal income tax considerations. The relevant abstractions include `Person`, `Claim` and `Transaction`. 
+For questions relating to United States federal income tax considerations, relevant symbols include `Person`, `Claim` and `Transaction`.
 
 #### `Person`
-Abstractions in the nature of `Person` include `Entity`, and this concept is developed at a general level that is not specific to tax. Tax-specific determinations relate to entity classification, domicile, residency, control, citizenship and other matters that are specific to a `Person`. 
+
+- `Person`
+- `Residency`
+- `Ownership`
+- `Entity`
+- `Control`
+- `EntityClassification`
+
+
+United States federal income tax considerations generally relate in some way to a person and to determinations that are to be made in respect of such person. Determinations that are made in relation to a person are generally calendar-based computations. 
+
+##### `Person`
+A `Person` concept/symbol was needed. Since the "person" of interest is almost always a juridical person and not a natural person, there was a need for this `Person` concept to hold information as to the identity of its `owner`. Since the `owner` will itself be of type `Person`, `owners` was developed as an array of `Person` objects. 
+
+##### `Ownership`
+The concept of `Ownership` was thus developed separately. 
+
+##### `Residency`
+The `Residency` concept was also developed separately. `Residency` related determinations are heavily calendar-based. Calendar computations are useful in many contexts and are therefore developed independently.
+
+##### `Entity`
+An `Entity` concept was constructed as an interaction between the `Person` concept and the `Ownership` concept. 
+
+##### `Control`
+The interaction between three concepts--`Entity`, `Ownership` and `Person`-- are captured in a `Control` concept. 
+
+##### `EntityClassification`
+
+
+
+
 
 #### `Claim`
 Abstractions in the nature of `Claim`s include anything that might be shown on a balance sheet. The word `Claim` is used because we do not wish to force conclusions upon the machine. The statement that a claim is an "asset" or a "liability" is a conclusion. We would like for our machines to learn to make these conclusions.
