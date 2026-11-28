@@ -1,6 +1,21 @@
 # Javaad Ali
 
-It is said that God created man and taught to him the names of things. Here, we have machines. We would like to teach these machines the names of things. Some of us will do this better than others. 
+It is said that God created man and taught to him the names of things. A person who has been "taught" is a person who has been "caused to learn". Names are abstractions. Abstractions are represented through symbols. The ability to manipulate symbols is the better part of what we call "intelligence." Here, it is our purpose to teach machines the names of things. That is to say that we wish to provide machines with symbols that can be manipulated in ways that are useful to us. 
+
+The repositories presented below are principally concerned with the development of symbols that can be manipulated in ways that are useful to us. Utility is measured with respect to a particular objective. 
+
+### Tax
+Repositories presented under "Tax" are principally concerned with the development of abstractions that can be used to produce useful results to questions relating to United States federal income tax considerations. The relevant abstractions include `Person`, `Claim` and `Transaction`. 
+
+#### `Person`
+Abstractions in the nature of `Person` include `Entity`, and this concept is developed at a general level that is not specific to tax. Tax-specific determinations relate to entity classification, domicile, residency, control, citizenship and other matters that are specific to a `Person`. 
+
+#### `Claim`
+Abstractions in the nature of `Claim`s include anything that might be shown on a balance sheet. The word `Claim` is used because we do not wish to force conclusions upon the machine. The statement that a claim is an "asset" or a "liability" is a conclusion. We would like for our machines to learn to make these conclusions.
+
+#### `Transaction`
+A `Transaction` is an occurrence the effect of which is a change in the interest held by a `Person` in a particular `Claim`. `Transaction` concepts often implicate calendar computations. 
+
 
 
 
