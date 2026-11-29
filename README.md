@@ -9,7 +9,9 @@ For questions relating to United States federal income tax considerations, relev
 
 #### `Person`
 
-- `Person`
+- `LocationDuration`
+- `Owner`
+- 
 - `Residency`
 - `Ownership`
 - `Entity`
@@ -20,7 +22,9 @@ For questions relating to United States federal income tax considerations, relev
 United States federal income tax considerations generally relate in some way to a person and to determinations that are to be made in respect of such person. Determinations that are made in relation to a person are generally calendar-based computations. 
 
 ##### `Person`
-A `Person` concept/symbol was needed. Since the "person" of interest is almost always a juridical person and not a natural person, there was a need for this `Person` concept to hold information as to the identity of its `owner`. Since the `owner` will itself be of type `Person`, `owners` was developed as an array of `Person` objects. 
+A `Person` will have a point of origin. This may be the jurisdiction of its formation, in the case of a juridical entity. It may be its place of birth, in the case of a natural person. For each moment in the `lifetime` of a `Person`, there will need to be associated with such moment in time a particular location in space. We'll call this `LocationDuration` to make clear that we are fundamentally interested in units of location (state, country, etc) over intervals of time (days, years, etc.). The location of a person at time `t=0` is its origin. The `origin` concept thus collapses down to a special case of a `LocationDuration` concept. 
+
+
 
 ##### `Ownership`
 The concept of `Ownership` was thus developed separately. 
