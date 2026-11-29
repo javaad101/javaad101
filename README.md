@@ -1,6 +1,6 @@
 # Javaad Ali
 
-The ability to manipulate symbols is the better part of what we call "intelligence." Here, we wish to provide machines with symbols that can be manipulated in ways that are useful to us. 
+The ability to manipulate abstractions is the better part of what we call "intelligence." Here, we wish to provide machines with abstractions that can be manipulated in ways that are useful to us. 
 
 The repositories presented below are principally concerned with the development of symbols that can be manipulated in ways that are useful to us. Utility is measured with respect to a particular objective. 
 
