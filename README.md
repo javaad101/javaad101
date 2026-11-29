@@ -9,37 +9,24 @@ For questions relating to United States federal income tax considerations, relev
 
 #### `Person`
 
-- `LocationDuration`
 - `Owner`
-- 
-- `Residency`
-- `Ownership`
-- `Entity`
-- `Control`
-- `EntityClassification`
+- `Location`
+- `EntityLegalForm`
 
 
-United States federal income tax considerations generally relate in some way to a person and to determinations that are to be made in respect of such person. Determinations that are made in relation to a person are generally calendar-based computations. 
+A `Person` must have the property that, with respect to each (a) moment in time, one is able to provide (b) the name of its owner, (c) a legal form and (c) a location. 
 
-##### `Person`
-A `Person` will have a point of origin. This may be the jurisdiction of its formation, in the case of a juridical entity. It may be its place of birth, in the case of a natural person. For each moment in the `lifetime` of a `Person`, there will need to be associated with such moment in time a particular location in space. We'll call this `LocationDuration` to make clear that we are fundamentally interested in units of location (state, country, etc) over intervals of time (days, years, etc.). The location of a person at time `t=0` is its origin. The `origin` concept thus collapses down to a special case of a `LocationDuration` concept. 
+Moments in time are expressed as ISO 8601. 
 
+Legal forms come from ISO 20275.
 
+Places come from ISO 3166. 
 
-##### `Ownership`
-The concept of `Ownership` was thus developed separately. 
+###### `Residency`
+`Residency` is a conclusion. It is computed from the location of a `Person` over certain intervals of time. 
 
-##### `Residency`
-The `Residency` concept was also developed separately. `Residency` related determinations are heavily calendar-based. Calendar computations are useful in many contexts and are therefore developed independently.
-
-##### `Entity`
-An `Entity` concept was constructed as an interaction between the `Person` concept and the `Ownership` concept. 
-
-##### `Control`
-The interaction between three concepts--`Entity`, `Ownership` and `Person`-- are captured in a `Control` concept. 
-
-##### `EntityClassification`
-
+###### `EntityClassification`
+`EntityClassification` is a conclusion. It is determination of law that is made on the basis of facts that include 
 
 
 
